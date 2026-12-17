@@ -466,4 +466,13 @@
       </profile>
     </profiles>
   </user_rights>
+  <meta>
+    <classes>
+      <class id="CoverageBasedWorkingTimeComputer" _delta="define">
+        <interfaces>
+          <interface id="iWorkingTimeComputer"/>
+        </interfaces>
+      </class>
+    </classes>
+  </meta>
 </itop_design>
